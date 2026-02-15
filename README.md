@@ -1,1 +1,1 @@
-# pneumonia-detection-demo-main
+# pneumonia-detection-demo
